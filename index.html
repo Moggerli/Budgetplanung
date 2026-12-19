@@ -11,22 +11,7 @@
 <link rel="icon" type="image/png" sizes="1024x1024" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <title>Budgetplanung</title>
-<style> .catrow {
-  color: var(--ink);
-}
-.catrow .sym {
-  color: var(--muted);
-}
-.catrow .chev,
-.month button {
-  color: var(--rust);
-}
-nav button {
-  color: var(--muted);
-}
-nav button.active {
-  color: var(--rust);
-}
+<style>
 :root{--paper:#f4e6d5;--card:#fff7ec;--ink:#302820;--muted:#77695c;--line:#a58b70;--olive:#77764f;--rust:#b65030;--pale:#e8d4bd}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 .app{max-width:700px;margin:auto;min-height:100vh;padding:env(safe-area-inset-top) 14px calc(90px + env(safe-area-inset-bottom));background-color:var(--paper);background-image:radial-gradient(#bba88d30 .75px,transparent .75px),linear-gradient(135deg,#fff6e8aa,#ead8c3aa);background-size:7px 7px,100% 100%;}
@@ -50,6 +35,22 @@ nav button{border:0;background:none;color:var(--muted);font-size:11px;display:fl
 .tx{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #ddcbb6;font-size:14px}.tx small{display:block;color:var(--muted);margin-top:3px}.tx button{border:0;background:none;color:var(--rust);padding:0 0 0 8px}
 .muted{color:var(--muted);font-size:13px}.setting{padding:10px 0;border-bottom:1px solid #ddcbb6}
 @media(max-width:380px){.donut{width:100px;height:100px}.donut:before{inset:14px}.catrow{font-size:11px}.card h2{font-size:21px}.total{font-size:11px}}
+.catrow, .catrow .catname {
+  color: #302820 !important;
+}
+.catrow .sym {
+  color: #a58b70 !important;
+}
+.catrow .chev,
+.month button {
+  color: #b65030 !important;
+}
+nav button {
+  color: #77695c !important;
+}
+nav button.active {
+  color: #b65030 !important;
+}
 </style>
 </head>
 <body>
