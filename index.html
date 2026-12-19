@@ -11,7 +11,22 @@
 <link rel="icon" type="image/png" sizes="1024x1024" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <title>Budgetplanung</title>
-<style>
+<style> .catrow {
+  color: var(--ink);
+}
+.catrow .sym {
+  color: var(--muted);
+}
+.catrow .chev,
+.month button {
+  color: var(--rust);
+}
+nav button {
+  color: var(--muted);
+}
+nav button.active {
+  color: var(--rust);
+}
 :root{--paper:#f4e6d5;--card:#fff7ec;--ink:#302820;--muted:#77695c;--line:#a58b70;--olive:#77764f;--rust:#b65030;--pale:#e8d4bd}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 .app{max-width:700px;margin:auto;min-height:100vh;padding:env(safe-area-inset-top) 14px calc(90px + env(safe-area-inset-bottom));background-color:var(--paper);background-image:radial-gradient(#bba88d30 .75px,transparent .75px),linear-gradient(135deg,#fff6e8aa,#ead8c3aa);background-size:7px 7px,100% 100%;}
